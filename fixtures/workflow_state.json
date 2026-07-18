@@ -1,0 +1,470 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "question-sign",
+  "modified": "2023-04-12 12:29:03.571280",
+  "name": "Pending",
+  "style": "",
+  "workflow_state_name": "Pending"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "ok-sign",
+  "modified": "2023-04-12 12:29:03.573512",
+  "name": "Approved",
+  "style": "Success",
+  "workflow_state_name": "Approved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "remove",
+  "modified": "2023-04-12 12:29:03.575714",
+  "name": "Rejected",
+  "style": "Danger",
+  "workflow_state_name": "Rejected"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-12 13:29:33.787877",
+  "name": "Approval Pending by Manager",
+  "style": "",
+  "workflow_state_name": "Approval Pending by Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-12 13:29:47.605506",
+  "name": "Approval Pending by Engineer IT",
+  "style": "",
+  "workflow_state_name": "Approval Pending by Engineer IT"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-12 13:30:01.906607",
+  "name": "Approval Pending by Manager IT",
+  "style": "",
+  "workflow_state_name": "Approval Pending by Manager IT"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-12 13:30:11.555002",
+  "name": "Pending for Asset Allocation",
+  "style": "",
+  "workflow_state_name": "Pending for Asset Allocation"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-12 13:30:20.489613",
+  "name": "Allocated",
+  "style": "",
+  "workflow_state_name": "Allocated"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-12 13:30:27.764185",
+  "name": "Pending for Closure by Employee",
+  "style": "",
+  "workflow_state_name": "Pending for Closure by Employee"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-12 13:32:40.024778",
+  "name": "Closed",
+  "style": "",
+  "workflow_state_name": "Closed"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-12 13:33:16.111914",
+  "name": "Received",
+  "style": "",
+  "workflow_state_name": "Received"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-12 13:44:20.477758",
+  "name": "Approval Pending by Asset Manager",
+  "style": "",
+  "workflow_state_name": "Approval Pending by Asset Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-12 13:44:36.559562",
+  "name": "Pending for Asset Movement/Issue by Engineer IT",
+  "style": "",
+  "workflow_state_name": "Pending for Asset Movement/Issue by Engineer IT"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-12 13:44:50.924349",
+  "name": "Received by Employee",
+  "style": "",
+  "workflow_state_name": "Received by Employee"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.507057",
+  "name": "Quotations Received",
+  "style": "",
+  "workflow_state_name": "Quotations Received"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.551089",
+  "name": "Awaiting Supplier Quotation",
+  "style": "",
+  "workflow_state_name": "Awaiting Supplier Quotation"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.566293",
+  "name": "Material Ordered",
+  "style": "",
+  "workflow_state_name": "Material Ordered"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.581526",
+  "name": "Material Transferred",
+  "style": "",
+  "workflow_state_name": "Material Transferred"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.595343",
+  "name": "Material Received",
+  "style": "",
+  "workflow_state_name": "Material Received"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.610104",
+  "name": "Pending for Material Transfer or Procurement",
+  "style": "",
+  "workflow_state_name": "Pending for Material Transfer or Procurement"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.624297",
+  "name": "Ordered",
+  "style": "",
+  "workflow_state_name": "Ordered"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.639328",
+  "name": "Approval Pending by Procurement Manager",
+  "style": "",
+  "workflow_state_name": "Approval Pending by Procurement Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.653454",
+  "name": "Approval Pending by Procurement Executive",
+  "style": "",
+  "workflow_state_name": "Approval Pending by Procurement Executive"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.668119",
+  "name": "Open",
+  "style": "",
+  "workflow_state_name": "Open"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.681851",
+  "name": "Saved",
+  "style": "",
+  "workflow_state_name": "Saved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.695605",
+  "name": "Asset Allocation Initiated",
+  "style": "",
+  "workflow_state_name": "Asset Allocation Initiated"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.741115",
+  "name": "Pending for Asset Movement/Issue",
+  "style": "",
+  "workflow_state_name": "Pending for Asset Movement/Issue"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.766602",
+  "name": "Pending for Asset Movement",
+  "style": "",
+  "workflow_state_name": "Pending for Asset Movement"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.807416",
+  "name": "Cancel",
+  "style": "",
+  "workflow_state_name": "Cancel"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.835038",
+  "name": "Issued",
+  "style": "",
+  "workflow_state_name": "Issued"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.877111",
+  "name": "Save as draft",
+  "style": "",
+  "workflow_state_name": "Save as draft"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.914622",
+  "name": "Save for later",
+  "style": "",
+  "workflow_state_name": "Save for later"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.935806",
+  "name": "Need to Raise Material Request",
+  "style": "",
+  "workflow_state_name": "Need to Raise Material Request"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.961830",
+  "name": "Wait for Procurement Process",
+  "style": "",
+  "workflow_state_name": "Wait for Procurement Process"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:02.992639",
+  "name": "Wait for Asset Movement",
+  "style": "",
+  "workflow_state_name": "Wait for Asset Movement"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:03.020610",
+  "name": "Waiting for Asset Movement",
+  "style": "",
+  "workflow_state_name": "Waiting for Asset Movement"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:03.105651",
+  "name": "Approved by Employee Manager",
+  "style": "",
+  "workflow_state_name": "Approved by Employee Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:03.143760",
+  "name": "Approved by Manager",
+  "style": "",
+  "workflow_state_name": "Approved by Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:03.158357",
+  "name": "Approved by Procurement Manager",
+  "style": "",
+  "workflow_state_name": "Approved by Procurement Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:03.172520",
+  "name": "Approved by Procurement Executive",
+  "style": "",
+  "workflow_state_name": "Approved by Procurement Executive"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:03.187947",
+  "name": "Request Review",
+  "style": "",
+  "workflow_state_name": "Request Review"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:03.201948",
+  "name": "Draft Cancelled",
+  "style": "",
+  "workflow_state_name": "Draft Cancelled"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:03.222998",
+  "name": "Cancelled",
+  "style": "",
+  "workflow_state_name": "Cancelled"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:03.236826",
+  "name": "Submitted",
+  "style": "",
+  "workflow_state_name": "Submitted"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:03.250649",
+  "name": "Approved by Purchase Manager",
+  "style": "",
+  "workflow_state_name": "Approved by Purchase Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:03.272810",
+  "name": "Approval Pending",
+  "style": "",
+  "workflow_state_name": "Approval Pending"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:03.287560",
+  "name": "Approval Pending by Stock Manager",
+  "style": "",
+  "workflow_state_name": "Approval Pending by Stock Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-25 20:12:03.301367",
+  "name": "Approval Pending by Purchase Manager",
+  "style": "",
+  "workflow_state_name": "Approval Pending by Purchase Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-26 16:21:49.497122",
+  "name": "Supplier waiting for Quotation Approval",
+  "style": "",
+  "workflow_state_name": "Supplier waiting for Quotation Approval"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-26 16:22:34.820283",
+  "name": "Quotation Approved",
+  "style": "",
+  "workflow_state_name": "Quotation Approved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-26 16:51:05.936957",
+  "name": "Quotation Approved and Sent",
+  "style": "",
+  "workflow_state_name": "Quotation Approved and Sent"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2023-04-12 13:29:12.118534",
+  "name": "Draft",
+  "style": "",
+  "workflow_state_name": "Draft"
+ }
+]

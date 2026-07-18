@@ -1,0 +1,110 @@
+
+/* Custom CSS for changing sidebar background color */
+.layout-side-section {
+    background-color: #edf6f9;
+}
+
+.links-widget-box {
+    background-color: #edf6f9;
+}
+
+.number-widget-box {
+    background-color: #edf6f9;
+}
+
+.shortcut-widget-box {
+    background-color: #edf6f9;
+}
+
+.shortcut-widget-box {
+    background-color: #edf6f9;
+}
+
+.quick-list-widget-box {
+    background-color: #edf6f9;
+}
+
+.quick-list-widget-box {
+    background-color: #edf6f9;
+}
+
+.shortcut-widget-box {
+    background-color: #edf6f9;
+}
+
+.quick-list-widget-box {
+    background-color: #edf6f9;
+}
+
+.list-row-container {
+    background-color: #edf6f9;
+}
+.content .page-container {
+    background-color: #edf6f9; 
+}
+.page-head {
+    background-color: #edf6f9; 
+}
+
+.col .flex justify-content-end {
+    display: none;
+}
+
+
+/* #edf6f9 old color code*/
+
+/* .flex.col.page-actions.justify-content-end {
+    display: none !important;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Hide filter details */
+ul#awesomplete_list_3 li:has(span.text-muted) {
+    display: none;
+}
+
+/* Hide "Create a new Room" option */
+ul#awesomplete_list_3 li:has(i.fa-plus) {
+    display: none;
+}
+
+/* Hide "Advanced Search" option */
+ul#awesomplete_list_3 li:has(i.fa-search) {
+    display: none;
+}
+
+
+
+
+/* Hide filter details for all rows */
+ul#awesomplete_list_3 li span.text-muted {
+    display: none;
+}
+
+/* Hide "Create a new Room" option */
+ul#awesomplete_list_3 li i.fa-plus {
+    display: none;
+}
+
+/* Hide "Advanced Search" option */
+ul#awesomplete_list_3 li i.fa-search {
+    display: none;
+}
+
+
+.footer-powered {
+    display: none;
+}
